@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI HSK Pronunciation Master</title>
+    <style>
+        :root {
+            --primary: #e74c3c;
+            --secondary: #c0392b;
+            --success: #2ecc71;
+            --warning: #f39c12;
+            --info: #3498db;
+            --dark: #2c3e50;
+            --gray: #7f8c8d;
+            --light-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            color: var(--dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 95vh;
+        }
+
+        .app-container {
+            max-width: 700px;
+            width: 100%;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        header { text-align: center; margin-bottom: 25px; }
+        h1 { color: var(--primary); margin: 0 0 8px 0; font-size: 28px; }
+        .desc { font-size: 15px; color: var(--gray); margin: 0; }
+
+        /* Controls: Level & Type */
+        .controls-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .control-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn-select {
+            padding: 8px 20px;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 14px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-select.active { background: var(--primary); color: white; }
+        
+        .type-btn { border-color: var(--info); color: var(--info); }
+        .type-btn.active { background: var(--info); color: white; }
+
+        /* Display Card */
+        .display-card {
+            background: var(--light-bg);
+            border: 1px solid #eef2f5;
+            padding: 40px 25px;
+            border-radius: 16px;
+            text-align: center;
+            margin-bottom: 25px;
+            min-height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hz-text {
+            font-size: 50px;
+            font-weight: bold;
+            margin: 0;
+            color: #1a202c;
+            letter-spacing: 2px;
+            line-height: 1.3;
+        }
+
+        .hz-text.sentence { font-size: 35px; } /* Nhỏ hơn khi hiển thị câu dài */
+
+        .py-text {
+            font-size: 20px;
+            color: #4a5568;
+            margin: 15px 0 10px 0;
+            font-weight: 500;
+        }
+
+        .vn-text {
+            font-size: 16px;
+            color:
